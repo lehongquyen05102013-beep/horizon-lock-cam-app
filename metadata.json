@@ -1,0 +1,6 @@
+{
+  "name": "Horizon Lock",
+  "description": "Camera khóa đường chân trời bằng cảm biến con quay hồi chuyển (gyro) tự thích ứng cho mọi điện thoại Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

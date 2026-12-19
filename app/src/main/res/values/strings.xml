@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Horizon Lock</string>
+
+    <!-- Modes -->
+    <string name="mode_lock_360">Khóa 360°</string>
+    <string name="mode_lock_45">Khóa ±45°</string>
+    <string name="mode_guide_only">Chỉ thước</string>
+
+    <!-- Top bar & status -->
+    <string name="status_level">CÂN BẰNG</string>
+    <string name="status_locked">ĐÃ KHÓA</string>
+    <string name="status_guide">THƯỚC ĐO</string>
+    <string name="flash_toggle">Đèn flash</string>
+    <string name="grid_toggle">Lưới bố cục</string>
+    <string name="sensors_open">Chẩn đoán cảm biến</string>
+    <string name="settings_open">Cài đặt ổn định</string>
+    <string name="flip_camera">Đổi camera</string>
+    <string name="shutter_capture">Chụp ảnh cân bằng</string>
+    <string name="gallery_open">Xem ảnh đã chụp</string>
+    <string name="back">Quay lại</string>
+    <string name="close">Đóng</string>
+    <string name="share">Chia sẻ</string>
+    <string name="delete">Xóa ảnh</string>
+
+    <!-- Camera permission & fallback -->
+    <string name="camera_permission_title">Cần quyền Camera</string>
+    <string name="camera_permission_body">Cho phép truy cập camera để xem trực tiếp và chụp ảnh khóa đường chân trời bằng cảm biến con quay hồi chuyển.</string>
+    <string name="camera_permission_action">Cấp quyền Camera</string>
+    <string name="camera_unavailable_title">Chế độ cảm biến trực tiếp</string>
+    <string name="camera_unavailable_body">Thiết bị chưa có camera khả dụng — vẫn đang chạy thước khóa chân trời bằng cảm biến thực.</string>
+    <string name="simulate_tilt_hint">Kéo thanh để thử nghiêng khi máy không có cảm biến</string>
+
+    <!-- Sensors -->
+    <string name="sensor_tier_game_rv">Game Rotation Vector</string>
+    <string name="sensor_tier_rv">Rotation Vector</string>
+    <string name="sensor_tier_gyro_fusion">Gyro + Accel Fusion</string>
+    <string name="sensor_tier_gravity">Gravity Tilt Fallback</string>
+    <string name="sensor_tier_accel">Accel Tilt Fallback</string>
+    <string name="sensor_tier_none">Không có cảm biến</string>
+    <string name="sensor_tier_short_game_rv">GYRO+RV</string>
+    <string name="sensor_tier_short_rv">RV 9-AXIS</string>
+    <string name="sensor_tier_short_gyro_fusion">GYRO+ACC</string>
+    <string name="sensor_tier_short_gravity">GRAVITY</string>
+    <string name="sensor_tier_short_accel">ACCEL</string>
+    <string name="sensor_tier_short_none">DEMO</string>
+
+    <!-- Sensor / Settings sheet -->
+    <string name="sheet_title_controls">Cân bằng &amp; Cảm biến</string>
+    <string name="section_active_sensor">Cảm biến đang hoạt động</string>
+    <string name="section_hardware_list">Hỗ trợ phần cứng trên máy này</string>
+    <string name="section_calibration">Hiệu chỉnh góc chuẩn</string>
+    <string name="section_stabilization">Tinh chỉnh ổn định</string>
+    <string name="btn_calibrate_zero">Đặt làm góc 0°</string>
+    <string name="btn_reset_zero">Xóa hiệu chỉnh</string>
+    <string name="label_smoothing">Độ mượt lọc rung</string>
+    <string name="label_max_crop">Zoom tối đa chống góc đen</string>
+    <string name="label_aspect_ratio">Tỷ lệ khung hình</string>
+    <string name="label_haptic">Rung nhẹ khi chạm mốc 0°</string>
+    <string name="label_pitch_ladder">Hiện thang góc nghiêng dọc</string>
+    <string name="label_roll">Nghiêng ngang (Roll)</string>
+    <string name="label_pitch">Ngẩng / Cúi (Pitch)</string>
+    <string name="label_crop_factor">Hệ số crop</string>
+    <string name="label_sample_rate">Tần số quét</string>
+    <string name="available">Có sẵn</string>
+    <string name="missing">Không có</string>
+    <string name="calibrated_badge">Đã bù %1$+.1f°</string>
+
+    <!-- Capture / Gallery -->
+    <string name="photo_saved">Đã lưu ảnh cân bằng vào Thư viện (HorizonLock)</string>
+    <string name="photo_save_error">Không thể lưu ảnh. Vui lòng thử lại.</string>
+    <string name="gallery_title">Ảnh đã chụp</string>
+    <string name="gallery_empty_title">Chưa có ảnh nào</string>
+    <string name="gallery_empty_body">Nhấn nút chụp tròn ở màn hình chính để lưu ảnh đã khóa đường chân trời.</string>
+    <string name="photo_tilt_corrected">Đã bù nghiêng %1$+.1f°</string>
+</resources>
